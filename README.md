@@ -196,6 +196,10 @@ For a related step-by-step explanation of the same topic, see the Vayuyaan guide
 
 The guide provides additional background on the circuit, driver behavior, and practical setup.
 
+## Related motor-driver reference
+
+For a comparison of common Arduino motor-driver options and their use cases, see the [motor-driver guide on GitHub Pages](https://vayuyaan13.github.io/vayuyaan/motor-drivers/).
+
 ## Important note
 
 The wiring above assumes a classic L293D IC pinout. If you are using an L293D breakout or motor-driver module, use its labels and documentation.
